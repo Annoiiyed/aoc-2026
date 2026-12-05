@@ -7,9 +7,11 @@
 % so each one is called through its module name instead.
 :- use_module(day01, []).
 :- use_module(day02, []).
+:- use_module(day03, []).
 
 solver(1, day01).
 solver(2, day02).
+solver(3, day03).
 
 opt_type(day, day, integer).
 opt_type(d,   day, integer).
