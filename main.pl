@@ -6,8 +6,10 @@
 % Day modules are loaded with an empty import list: they all export run/0,
 % so each one is called through its module name instead.
 :- use_module(day01, []).
+:- use_module(day02, []).
 
 solver(1, day01).
+solver(2, day02).
 
 opt_type(day, day, integer).
 opt_type(d,   day, integer).

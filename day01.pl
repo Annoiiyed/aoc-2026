@@ -2,6 +2,7 @@
 :- use_module(library(dcg/basics)).
 :- use_module(library(pure_input)).
 :- use_module(library(lists)).
+:- use_module(library(plunit)).
 
 input([N|Ns]) --> blanks, integer(N), !, input(Ns).
 input([])     --> blanks, eos.
